@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JJang_Flex - 메인 화면</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ===== 상단 헤더 ===== -->
+  <header class="site-header">
+    <div class="header-inner">
+      <h1 class="logo">JJang_Flex</h1>
+      <nav class="main-nav">
+        <ul>
+          <li><a href="#">홈</a></li>
+          <li><a href="#">TV 프로그램</a></li>
+          <li><a href="#">영화</a></li>
+          <li><a href="#">NEW! 요즘 대세</a></li>
+          <li><a href="#">내가 찜한 콘텐츠</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <button class="btn-login">로그인</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== 메인 콘텐츠 ===== -->
+  <main style="padding-top: 64px;">
+
+    <!-- 중앙 대표 배너 -->
+    <section class="main-banner" aria-label="대표 배너">
+      <div class="banner-bg-grid" aria-hidden="true">
+        <img src="https://picsum.photos/seed/bg01/200/300" alt="" />
+        <img src="https://picsum.photos/seed/bg02/200/300" alt="" />
+        <img src="https://picsum.photos/seed/bg03/200/300" alt="" />
+        <img src="https://picsum.photos/seed/bg04/200/300" alt="" />
+        <img src="https://picsum.photos/seed/bg05/200/300" alt="" />
+        <img src="https://picsum.photos/seed/bg06/200/300" alt="" />
+        <img src="https://picsum.photos/seed/bg07/200/300" alt="" />
+        <img src="https://picsum.photos/seed/bg08/200/300" alt="" />
+        <img src="https://picsum.photos/seed/bg09/200/300" alt="" />
+        <img src="https://picsum.photos/seed/bg10/200/300" alt="" />
+        <img src="https://picsum.photos/seed/bg11/200/300" alt="" />
+        <img src="https://picsum.photos/seed/bg12/200/300" alt="" />
+        <img src="https://picsum.photos/seed/bg13/200/300" alt="" />
+        <img src="https://picsum.photos/seed/bg14/200/300" alt="" />
+        <img src="https://picsum.photos/seed/bg15/200/300" alt="" />
+        <img src="https://picsum.photos/seed/bg16/200/300" alt="" />
+      </div>
+      <div class="banner-bg-overlay"></div>
+      <div class="banner-content">
+        <h2 class="banner-title">영화, 시리즈 등을<br />무제한으로</h2>
+        <p class="banner-desc">
+          다양한 디바이스에서 시청하세요. 언제든지 해지하실 수 있습니다.
+        </p>
+        <div class="banner-buttons">
+          <button class="btn btn-primary">▶ 재생</button>
+          <button class="btn btn-secondary">ℹ 상세 정보</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 카드 섹션 1: 계속 보는 콘텐츠 -->
+    <section class="content-section" aria-label="계속 보는 콘텐츠">
+      <h3 class="section-title">계속 보는 콘텐츠</h3>
+      <div class="card-list">
+
+        <article class="card">
+          <div class="card-thumbnail">
+            <img src="https://picsum.photos/seed/stranger/300/450" alt="Stranger Things" />
+            <div class="card-overlay">
+              <button class="overlay-play">▶</button>
+              <button class="overlay-info">ℹ</button>
+            </div>
+          </div>
+          <div class="card-info">
+            <h4 class="card-title">Stranger Things</h4>
+            <p class="card-meta">2022 · SF/공포 · 시즌 4</p>
+            <div class="progress-bar"><div class="progress-fill" style="width: 65%;"></div></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-thumbnail">
+            <img src="https://picsum.photos/seed/breaking/300/450" alt="Breaking Bad" />
+            <div class="card-overlay">
+              <button class="overlay-play">▶</button>
+              <button class="overlay-info">ℹ</button>
+            </div>
+          </div>
+          <div class="card-info">
+            <h4 class="card-title">Breaking Bad</h4>
+            <p class="card-meta">2013 · 범죄/드라마 · 시즌 5</p>
+            <div class="progress-bar"><div class="progress-fill" style="width: 40%;"></div></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-thumbnail">
+            <img src="https://picsum.photos/seed/narcos/300/450" alt="Narcos" />
+            <div class="card-overlay">
+              <button class="overlay-play">▶</button>
+              <button class="overlay-info">ℹ</button>
+            </div>
+          </div>
+          <div class="card-info">
+            <h4 class="card-title">Narcos</h4>
+            <p class="card-meta">2017 · 범죄/실화 · 시즌 3</p>
+            <div class="progress-bar"><div class="progress-fill" style="width: 80%;"></div></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-thumbnail">
+            <img src="https://picsum.photos/seed/walkingdead/300/450" alt="The Walking Dead" />
+            <div class="card-overlay">
+              <button class="overlay-play">▶</button>
+              <button class="overlay-info">ℹ</button>
+            </div>
+          </div>
+          <div class="card-info">
+            <h4 class="card-title">The Walking Dead</h4>
+            <p class="card-meta">2022 · 공포/액션 · 시즌 11</p>
+            <div class="progress-bar"><div class="progress-fill" style="width: 25%;"></div></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-thumbnail">
+            <img src="https://picsum.photos/seed/thrones/300/450" alt="Game of Thrones" />
+            <div class="card-overlay">
+              <button class="overlay-play">▶</button>
+              <button class="overlay-info">ℹ</button>
+            </div>
+          </div>
+          <div class="card-info">
+            <h4 class="card-title">Game of Thrones</h4>
+            <p class="card-meta">2019 · 판타지/드라마 · 시즌 8</p>
+            <div class="progress-bar"><div class="progress-fill" style="width: 55%;"></div></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-thumbnail">
+            <img src="https://picsum.photos/seed/callsaul/300/450" alt="Better Call Saul" />
+            <div class="card-overlay">
+              <button class="overlay-play">▶</button>
+              <button class="overlay-info">ℹ</button>
+            </div>
+          </div>
+          <div class="card-info">
+            <h4 class="card-title">Better Call Saul</h4>
+            <p class="card-meta">2022 · 범죄/드라마 · 시즌 6</p>
+            <div class="progress-bar"><div class="progress-fill" style="width: 70%;"></div></div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- 카드 섹션 2: 오늘의 TOP 콘텐츠 -->
+    <section class="content-section section-dark" aria-label="오늘의 TOP 콘텐츠">
+      <h3 class="section-title">오늘의 TOP 10 콘텐츠</h3>
+      <div class="card-list">
+
+        <article class="card card-top">
+          <div class="card-rank">1</div>
+          <div class="card-thumbnail">
+            <img src="https://picsum.photos/seed/witcher/300/450" alt="The Witcher" />
+            <div class="card-overlay">
+              <button class="overlay-play">▶</button>
+              <button class="overlay-info">ℹ</button>
+            </div>
+          </div>
+          <div class="card-info">
+            <h4 class="card-title">The Witcher</h4>
+            <p class="card-meta">2023 · 판타지/액션 · 시즌 3</p>
+          </div>
+        </article>
+
+        <article class="card card-top">
+          <div class="card-rank">2</div>
+          <div class="card-thumbnail">
+            <img src="https://picsum.photos/seed/blackmirror/300/450" alt="Black Mirror" />
+            <div class="card-overlay">
+              <button class="overlay-play">▶</button>
+              <button class="overlay-info">ℹ</button>
+            </div>
+          </div>
+          <div class="card-info">
+            <h4 class="card-title">Black Mirror</h4>
+            <p class="card-meta">2023 · SF/스릴러 · 시즌 6</p>
+          </div>
+        </article>
+
+        <article class="card card-top">
+          <div class="card-rank">3</div>
+          <div class="card-thumbnail">
+            <img src="https://picsum.photos/seed/bandbrothers/300/450" alt="Band of Brothers" />
+            <div class="card-overlay">
+              <button class="overlay-play">▶</button>
+              <button class="overlay-info">ℹ</button>
+            </div>
+          </div>
+          <div class="card-info">
+            <h4 class="card-title">Band of Brothers</h4>
+            <p class="card-meta">2001 · 전쟁/드라마 · 미니시리즈</p>
+          </div>
+        </article>
+
+        <article class="card card-top">
+          <div class="card-rank">4</div>
+          <div class="card-thumbnail">
+            <img src="https://picsum.photos/seed/moneyheist/300/450" alt="Money Heist" />
+            <div class="card-overlay">
+              <button class="overlay-play">▶</button>
+              <button class="overlay-info">ℹ</button>
+            </div>
+          </div>
+          <div class="card-info">
+            <h4 class="card-title">Money Heist</h4>
+            <p class="card-meta">2021 · 범죄/스릴러 · 시즌 5</p>
+          </div>
+        </article>
+
+        <article class="card card-top">
+          <div class="card-rank">5</div>
+          <div class="card-thumbnail">
+            <img src="https://picsum.photos/seed/loveblind/300/450" alt="Love is Blind" />
+            <div class="card-overlay">
+              <button class="overlay-play">▶</button>
+              <button class="overlay-info">ℹ</button>
+            </div>
+          </div>
+          <div class="card-info">
+            <h4 class="card-title">Love is Blind</h4>
+            <p class="card-meta">2024 · 연애/예능 · 시즌 6</p>
+          </div>
+        </article>
+
+        <article class="card card-top">
+          <div class="card-rank">6</div>
+          <div class="card-thumbnail">
+            <img src="https://picsum.photos/seed/theboys/300/450" alt="The Boys" />
+            <div class="card-overlay">
+              <button class="overlay-play">▶</button>
+              <button class="overlay-info">ℹ</button>
+            </div>
+          </div>
+          <div class="card-info">
+            <h4 class="card-title">The Boys</h4>
+            <p class="card-meta">2023 · 슈퍼히어로/액션 · 시즌 4</p>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- 카드 섹션 3: 새로 올라온 콘텐츠 -->
+    <section class="content-section" aria-label="새로 올라온 콘텐츠">
+      <h3 class="section-title">🆕 새로 올라온 콘텐츠</h3>
+      <div class="card-list">
+
+        <article class="card">
+          <div class="card-thumbnail">
+            <img src="https://picsum.photos/seed/cheftable/300/450" alt="Chef's Table" />
+            <span class="badge-new">NEW</span>
+            <div class="card-overlay">
+              <button class="overlay-play">▶</button>
+              <button class="overlay-info">ℹ</button>
+            </div>
+          </div>
+          <div class="card-info">
+            <h4 class="card-title">Chef's Table</h4>
+            <p class="card-meta">2024 · 다큐멘터리 · 시즌 7</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-thumbnail">
+            <img src="https://picsum.photos/seed/mindhunter/300/450" alt="Mindhunter" />
+            <span class="badge-new">NEW</span>
+            <div class="card-overlay">
+              <button class="overlay-play">▶</button>
+              <button class="overlay-info">ℹ</button>
+            </div>
+          </div>
+          <div class="card-info">
+            <h4 class="card-title">Mindhunter</h4>
+            <p class="card-meta">2019 · 범죄/스릴러 · 시즌 2</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-thumbnail">
+            <img src="https://picsum.photos/seed/altcarbon/300/450" alt="Altered Carbon" />
+            <span class="badge-new">NEW</span>
+            <div class="card-overlay">
+              <button class="overlay-play">▶</button>
+              <button class="overlay-info">ℹ</button>
+            </div>
+          </div>
+          <div class="card-info">
+            <h4 class="card-title">Altered Carbon</h4>
+            <p class="card-meta">2020 · SF/사이버펑크 · 시즌 2</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-thumbnail">
+            <img src="https://picsum.photos/seed/outlander/300/450" alt="Outlander" />
+            <span class="badge-new">NEW</span>
+            <div class="card-overlay">
+              <button class="overlay-play">▶</button>
+              <button class="overlay-info">ℹ</button>
+            </div>
+          </div>
+          <div class="card-info">
+            <h4 class="card-title">Outlander</h4>
+            <p class="card-meta">2023 · 로맨스/판타지 · 시즌 7</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-thumbnail">
+            <img src="https://picsum.photos/seed/bridgerton/300/450" alt="Bridgerton" />
+            <span class="badge-new">NEW</span>
+            <div class="card-overlay">
+              <button class="overlay-play">▶</button>
+              <button class="overlay-info">ℹ</button>
+            </div>
+          </div>
+          <div class="card-info">
+            <h4 class="card-title">Bridgerton</h4>
+            <p class="card-meta">2024 · 로맨스/시대극 · 시즌 3</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-thumbnail">
+            <img src="https://picsum.photos/seed/emilyinparis/300/450" alt="Emily in Paris" />
+            <span class="badge-new">NEW</span>
+            <div class="card-overlay">
+              <button class="overlay-play">▶</button>
+              <button class="overlay-info">ℹ</button>
+            </div>
+          </div>
+          <div class="card-info">
+            <h4 class="card-title">Emily in Paris</h4>
+            <p class="card-meta">2023 · 로맨스/코미디 · 시즌 4</p>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== 푸터 ===== -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p class="footer-contact">문의전화: 080-001-9999</p>
+      <nav class="footer-nav" aria-label="푸터 네비게이션">
+        <ul>
+          <li><a href="#">자주 묻는 질문</a></li>
+          <li><a href="#">고객 센터</a></li>
+          <li><a href="#">계정</a></li>
+          <li><a href="#">미디어 센터</a></li>
+          <li><a href="#">투자자 정보</a></li>
+          <li><a href="#">채용 정보</a></li>
+          <li><a href="#">이용 약관</a></li>
+          <li><a href="#">개인정보 처리방침</a></li>
+          <li><a href="#">쿠키 설정</a></li>
+          <li><a href="#">회사 정보</a></li>
+        </ul>
+      </nav>
+      <p class="footer-copy">&copy; 2024 JJang_Flex. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- ===== 스크롤 헤더 효과 스크립트 ===== -->
+  <script>
+    const header = document.querySelector('.site-header');
+
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 50) {
+        header.classList.add('scrolled');
+      } else {
+        header.classList.remove('scrolled');
+      }
+    });
+  </script>
+
+</body>
+</html>
